@@ -156,4 +156,4 @@ The launch options deliberately use a very low base resolution (`640x360`) + agg
 
 # Happy Potato Gaming!
 
-![This is real](https://img-backend-potato.pages.dev/endmemes.png)
+![This is real](https://img-backend-potato-pcvr.pages.dev/footer.png)
