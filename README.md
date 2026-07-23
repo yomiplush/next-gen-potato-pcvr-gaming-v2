@@ -1,7 +1,7 @@
-# next-gen-potato-gaming-v2
+# next-gen-potato-pcvr-gaming-v2
 CachyOS-based Next-Gen Potato Gaming Setup Guide
 
-![Install CachyOS](https://img-backend-potato.pages.dev/myrigs.png)
+![Thinkpad + Quest 3](https://img-backend-potato-pcvr.pages.dev/header.png)
 
 ## Overview
 
