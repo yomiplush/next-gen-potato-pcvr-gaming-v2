@@ -145,6 +145,15 @@ The -slr variant runs inside Valve’s Steam Linux Runtime container for maximum
 | `DXVK_ASYNC=1` | Enables asynchronous shader compilation in DXVK (Vulkan translation layer for DirectX). Reduces stutter, especially on first run. |
 | `DXVK_CONFIG="dxgi.maxDeviceMemory=4096"` | Limits reported VRAM to 4 GB (helps some older engines or memory-hungry titles avoid crashes). |
 | `PROTON_SET_GAME_RESOLUTION=640x360` | Forces a low internal render resolution. Combined with FSR/gamescope, this boosts performance while maintaining visual quality via upscaling. |
+| `PRESSURE_VESSEL_IMPORT_OPENXR_1_RUNTIMES=1` | Imports OpenXR runtimes into the Steam Runtime container. Required for proper VR/AR headset support (Quest, etc.) in some titles. |
+| `--enable-hw-video-decoding` | Forces hardware video decoding (VAAPI on AMD/Intel, NVDEC on NVIDIA). Makes in-game cutscenes and videos much lighter on the CPU. |
+| `-screen-width 100 -screen-height 100` | Forces the game to launch at an extremely low 100×100 resolution. Usually for testing, debugging, or compatibility with very old titles. (You’ll normally remove or change this for actual play.) |
+
+
+
+
+
+
 | `mangohud gamemoderun` | MangoHUD provides FPS, frametime, GPU/CPU usage overlay. GameMode applies automatic CPU governor, I/O priority, and scheduler tweaks for lower latency. |
 
 ## Other Components
