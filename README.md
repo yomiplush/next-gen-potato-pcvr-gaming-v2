@@ -13,7 +13,7 @@ on **CachyOS** using **Proton-CachyOS-SLR** with **FSR4** support. <br>
 ## Proof of Concept
 later
 
-## My Rigs (Thinkpad X13 Gen1) <br>
+## My Rigs (Thinkpad X13 Gen1) and Meta Quest 3 <br>
 <br>
 OS: CachyOS x86_64 <br>
 Host: LENOVO 20UGS2Q500 <br>
