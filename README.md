@@ -53,6 +53,7 @@ sudo pacman -Syu
 ## Dependency & Installation
 ```bash
 sudo pacman -S steam
+yay -S wivrn-dashboard
 ```
 
 2. Install Proton-CachyOS-SLR (Critical)This is the key package for FSR4 support. Install it first.
@@ -64,15 +65,12 @@ ln -s /usr/share/steam/compatibilitytools.d/proton-cachyos-slr ~/.local/share/St
 
 3. Install DependenciesCommon Required Packages
 ```bash
-sudo pacman -Syu \
-    gamemode lib32-gamemode \          # gamemoderun用
-    wine wine-ge-custom \              # Wine/Protonベース（GE推奨）
-    proton-cachyos \                   # CachyOS最適化Proton（FSR4対応強い）
-    dxvk lib32-dxvk \                  # DXVK（DXVK_ASYNC対応）
-    vulkan-radeon lib32-vulkan-radeon \ # AMD GPU前提（RDNA3）
-    mesa lib32-mesa vulkan-icd-loader lib32-vulkan-icd-loader \
-    libva-mesa-driver lib32-libva-mesa-driver \  # HWビデオデコード
-    steam  # Steam使用時（Proton経由）
+sudo pacman -S --needed \
+    mangohud lib32-mangohud \
+    gamemode lib32-gamemode \
+    proton-cachyos-slr \
+    vulkan-icd-loader lib32-vulkan-icd-loader \
+    steam
 ```
 
 🟥For AMD GPUs
@@ -118,8 +116,7 @@ sudo pacman -S --needed \
 
 ## 🔧Steam Launch Options (NVIDIA / AMD Common)
 ```bash
-mangohud gamemoderun PROTON_FSR4_RDNA3_UPGRADE=1 WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FSR_STRENGTH=2
-WINE_FULLSCREEN_FSR_MODE=performance DXVK_CONFIG="dxgi.maxDeviceMemory=4096" DXVK_ASYNC=1 PROTON_SET_GAME_RESOLUTION=640x360 %command%
+gamemoderun PROTON_FSR4_RDNA3_UPGRADE=1 WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FSR_STRENGTH=1 WINE_FULLSCREEN_FSR_MODE=performance DXVK_CONFIG="dxgi.maxDeviceMemory=4096" PRESSURE_VESSEL_IMPORT_OPENXR_1_RUNTIMES=1 DXVK_ASYNC=1 --enable-hw-video-decoding -screen-width 100 -screen-height 100
 ```
 
 ## 💎Improved Trick1
