@@ -1,5 +1,5 @@
 # next-gen-potato-pcvr-gaming-v2
-CachyOS-based Next-Gen Potato Gaming Setup Guide (WIP, sorry bro, soon)
+CachyOS-based Next-Gen Potato Gaming Setup Guide
 
 ![Thinkpad + Quest 3](https://img-backend-potato-pcvr.pages.dev/header.png)
 
@@ -11,7 +11,7 @@ on **CachyOS** using **Proton-CachyOS-SLR** with **FSR4** support. <br>
 **Single-boot** is strongly recommended.<br>
 
 ## Proof of Concept
-later
+* **Clips:** [© VRChat](https://www.dailymotion.com/video/xarecfm)
 
 ## My Rigs (Thinkpad X13 Gen1) and Meta Quest 3 <br>
 <br>
@@ -24,9 +24,6 @@ CPU: AMD Ryzen 5 PRO 4650U with Radeo <br>
 GPU: AMD ATI Radeon Vega Series / Rad <br>
 Memory: 7142MiB / 29793MiB <br>
 <br>
-
-## 60s Gameplay 
-later
 
 ## Prerequisites
 
