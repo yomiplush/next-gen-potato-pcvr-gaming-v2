@@ -112,7 +112,7 @@ sudo pacman -S --needed \
 gamemoderun PROTON_FSR4_RDNA3_UPGRADE=1 WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FSR_STRENGTH=1 WINE_FULLSCREEN_FSR_MODE=performance DXVK_CONFIG="dxgi.maxDeviceMemory=4096" PRESSURE_VESSEL_IMPORT_OPENXR_1_RUNTIMES=1 DXVK_ASYNC=1 PROTON_SET_GAME_RESOLUTION=640x360 --enable-hw-video-decoding -screen-width 100 -screen-height 100
 ```
 
-## 💎Improved Trick1
+## 💎Improved Trick
 1. Set "Performance" when you going to games (improved Framerate stuff)
 2. Set "1280x720" when you going to games
 3. then, don't setup over "Scale 100%" keep 100% good.
