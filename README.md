@@ -11,7 +11,7 @@ on **CachyOS** using **Proton-CachyOS-SLR** with **FSR4** support. <br>
 **Single-boot** is strongly recommended.<br>
 
 ## Proof of Concept
-![Diablo IV on No GPU Thinkpad](https://img-backend-potato.pages.dev/proof.png)
+later
 
 ## My Rigs (Thinkpad X13 Gen1) <br>
 <br>
@@ -25,12 +25,8 @@ GPU: AMD ATI Radeon Vega Series / Rad <br>
 Memory: 7142MiB / 29793MiB <br>
 <br>
 
-## * [60s Gameplay Collection (5 Titles)
-* **Clips:** [© Blizzard Entertaiment / Diablo IV](https://www.dailymotion.com/video/xardf1e)
-* * **Clips:** [© FROMSOFTWARE / Eldenring](https://www.dailymotion.com/video/xardj8a)
-  * * **Clips:** [© KONAMI / Metal Gear Solid V The Phantom Pain](https://www.dailymotion.com/video/xardktm)
-    * * **Clips:** [© KOJIMA PRODUCTION / Death Strandings 2](https://www.dailymotion.com/video/xardlki)
-      * * **Clips:** [© ArtPlay (505 Games) / BloodStained Ritual of the Night](https://www.dailymotion.com/video/xardm9e)
+## 60s Gameplay 
+later
 
 ## Prerequisites
 
