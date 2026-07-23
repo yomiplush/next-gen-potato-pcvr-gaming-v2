@@ -123,6 +123,14 @@ gamemoderun PROTON_FSR4_RDNA3_UPGRADE=1 WINE_FULLSCREEN_FSR=1 WINE_FULLSCREEN_FS
 ![Power Mode](https://img-backend-potato.pages.dev/power.png)
 ![Resolution](https://img-backend-potato.pages.dev/resolution.png)
 
+## 💎for VRChat
+Setting WiVRn and VRChat
+![WiVRn Settings](https://img-backend-potato.pages.dev/wivrn.jpg)
+![VRChat Settings](https://img-backend-potato.pages.dev/vrchat.png)
+
+Result
+![VRChat Framerate](https://img-backend-potato.pages.dev/vrchat2.png)
+
 ## Technical Explanations
 Why Proton-CachyOS-SLR? CachyOS-maintained fork of Proton Experimental.
 
