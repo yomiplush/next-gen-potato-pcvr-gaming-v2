@@ -140,6 +140,7 @@ The -slr variant runs inside Valve’s Steam Linux Runtime container for maximum
 
 | Variable | Purpose |
 | :--- | :--- |
+| `gamemoderun` | Launches the game through GameMode (Feral GameMode). It temporarily optimizes the Linux system: sets CPU governor to performance, increases I/O priority, disables screensaver, etc. Often gives noticeable FPS gains. |
 | `PROTON_FSR4_RDNA3_UPGRADE=1` | Enables AMD FSR 4 on RDNA 3 GPUs (e.g. RX 7000/9000 series). Downloads and injects the latest FSR 4 DLLs at runtime. |
 | `WINE_FULLSCREEN_FSR=1` + `STRENGTH=2` + `MODE=performance` | Legacy FSR 1/2/3 fullscreen upscaling fallback with sharpening control. |
 | `DXVK_ASYNC=1` | Enables asynchronous shader compilation in DXVK (Vulkan translation layer for DirectX). Reduces stutter, especially on first run. |
